@@ -1,6 +1,6 @@
 This is the underlying structure of the data used by the web-app.
 
-*WALL: Object  
+* WALL: Object  
  * ID: String, used for routing in URLs  
  * Access Password: Text/hashed text/whatever  
  * Admin Password: Text/hashed text/whatever  
