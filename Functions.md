@@ -3,7 +3,9 @@ A list of functions that the backend needs to be capable of. Will probably chang
 * Create a wall
 * Delete a wall
 * Update a wall, name/password/link
-  
+
+***
+
 
 * Add a user to a wall (create a user)
 * Delete a user on a wall
